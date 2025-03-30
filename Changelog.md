@@ -15,3 +15,9 @@
 * New Widgets: Link, Date
 
 ![image](https://github.com/user-attachments/assets/7f46bbfa-141d-4437-a6e2-1b366ece495e)
+
+* Art Category
+
+![image](https://github.com/user-attachments/assets/1d2efb33-7c53-4858-b884-538718d8a09a)
+
+
