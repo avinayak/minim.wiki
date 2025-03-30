@@ -7,3 +7,7 @@
 * Texture Density Control
 
 ![image](https://github.com/user-attachments/assets/4b592669-782e-4163-98de-6f1e9b6a64fd)
+
+* More controls for widget
+![image](https://github.com/user-attachments/assets/6ba93f14-0d3d-4db6-8b61-5c49f142bd2f)
+
