@@ -1,9 +1,9 @@
-# Version 3.1.42 Geist
+# Version 3.1.42
 
 * Custom Backgrounds!
 <img width="1542" alt="image" src="https://github.com/user-attachments/assets/68b7281e-9056-449d-ad9a-b984e0440ce1" />
 
-# Version 3.1.14 Geist
+# Version 3.1.14
 
 * Aero / Glassmorphism widget card
 
