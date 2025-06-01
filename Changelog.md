@@ -1,4 +1,4 @@
-# Version 3.1.42
+# Version 3.1.88
 
 * Custom Backgrounds!
 <img width="1542" alt="image" src="https://github.com/user-attachments/assets/68b7281e-9056-449d-ad9a-b984e0440ce1" />
