@@ -1,8 +1,7 @@
 # Version 3.1.14 Geist
 
 * Custom Backgrounds!
-
-![image](https://github.com/user-attachments/assets/c6fb41ec-db30-408f-b638-d93b70eb1f3c)
+<img width="1542" alt="image" src="https://github.com/user-attachments/assets/68b7281e-9056-449d-ad9a-b984e0440ce1" />
 
 # Version 3.1.14 Geist
 
